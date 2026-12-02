@@ -1,0 +1,17 @@
+name: Report an offer
+description: Report incorrect terms, an expired campaign or a broken source
+title: "[Correction] "
+body:
+  - type: input
+    id: offer
+    attributes:
+      label: Offer ID or name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Correction and evidence
+      description: Provide an official source and explain the affected market and condition.
+    validations:
+      required: true
