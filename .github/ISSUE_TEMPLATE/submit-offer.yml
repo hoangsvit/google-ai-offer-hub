@@ -1,0 +1,29 @@
+name: Submit an offer
+description: Submit a published Google AI promotion
+title: "[Offer] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Campaign name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+    validations:
+      required: true
+  - type: input
+    id: countries
+    attributes:
+      label: Eligible countries (or unknown)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Plan, duration, requirements, purchase and redemption deadlines
+      description: Include published terms. Do not submit credentials, personal information or private codes.
+    validations:
+      required: true
