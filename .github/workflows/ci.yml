@@ -17,10 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          cache: ${{ hashFiles('package-lock.json') != '' && 'npm' || '' }}
-      - name: Bootstrap lockfile for initial PR run only
-        if: hashFiles('package-lock.json') == ''
-        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          cache: npm
       - run: npm ci --no-audit --no-fund
       - run: npm run validate
       - run: npm test
