@@ -25,14 +25,22 @@ test("README is reproducible, complete and independent of JSON record order",asy
  const expected=renderReadme(catalog);
  assert.equal(expected,await readFile(new URL("../README.md",import.meta.url),"utf8"));
  assert.equal(expected,renderReadme({...catalog,offers:[...catalog.offers].reverse()}));
- assert.equal(expected.split("\n").filter(line=>line.startsWith("| ")&&line.includes("[Official source](")).length,catalog.offers.length);
+ assert.equal(expected.split("\n").filter(line=>line.startsWith("| [")).length,catalog.offers.length);
 });
 
-test("claim routes never fall back to terms or enable archived and unverified offers",()=>{
+test("compact table preserves sources and safe claim links",()=>{
  const o={status:"active",source_url:"https://one.google.com/offer/terms-and-conditions/example",redeem_url:null,redemption_method:null};
- assert.equal(redeemCell(o),"No public claim link confirmed");
- assert.equal(redeemCell({...o,redemption_method:"MyASUS"}),"MyASUS");
- assert.match(redeemCell({...o,redeem_url:"https://one.google.com/ai-student"}),/Claim \/ check eligibility/);
- assert.equal(redeemCell({...o,status:"expired",redeem_url:"https://one.google.com/ai-student"}),"Closed / expired");
- assert.equal(redeemCell({...o,status:"unverified",redeem_url:"https://one.google.com/ai-student"}),"No verified claim route");
+ assert.equal(redeemCell(o),"—");
+ assert.equal(redeemCell({...o,redemption_method:"MyASUS app"}),"App");
+ assert.equal(redeemCell({...o,redemption_method:"Link sent by email"}),"Email");
+ assert.equal(redeemCell({...o,redeem_url:"https://one.google.com/ai-student"}),"[Redeem](https://one.google.com/ai-student)");
+ for(const status of ["expired","closed","unverified"])assert.equal(redeemCell({...o,status,redeem_url:"https://one.google.com/ai-student"}),"—");
+ const md=renderReadme(catalog);
+ const lines=md.split("\n").filter(l=>l.startsWith("| ["));
+ assert.equal(lines.length,catalog.offers.length);
+ assert.ok(lines.every(l=>l.replaceAll("\\|","").split("|").length===7));
+ for(const o of catalog.offers){assert.ok(md.includes("]("+o.source_url+")"));assert.ok(md.includes("**"+o.title+"**"));if(o.redemption_method)assert.ok(md.includes(o.redemption_method));}
+ assert.ok(md.includes("<summary>Eligibility & claim instructions"));
+ assert.ok(md.includes("<summary>Candidates requiring verification"));
+ assert.ok(md.includes("<summary>Historical and closed offers"));
 });
