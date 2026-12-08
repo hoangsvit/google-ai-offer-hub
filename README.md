@@ -8,69 +8,71 @@ Independent catalog of Google AI promotions. No blog or private redemption codes
 
 Within each group: status priority (expiring soon, active, redeem only, invitation only; then unverified; closed before expired), date added (newest first), plan (Ultra, Pro, Plus, Varies), duration (longest first), title (A–Z), ID (tie-breaker). Date added is distinct from last verification and campaign start. Unknown durations sort last.
 
+Redeem links point to public claim or eligibility-check entry pages, not guaranteed checkout. Device, carrier or email-only offers show the actual claim route when known. Terms and claim instructions are separate; unverified and archived offers are not presented as redeemable.
+
 ## Current published offers (31)
 
-| Offer | Plan | Months | Market | Deadline | Conditions | Status |
-|---|---|---:|---|---|---|---|
-| [HONOR Magic V6 – selected markets](https://www.honor.com/uk/phones/honor-magic-v6/) | Pro | 3 | GB, SA, QA, PH (partial) | 2026-12-15 | device | expiring_soon |
-| [Xiaomi / POCO eligible devices – multi-market](https://one.google.com/offer/terms-and-conditions/xiaomi_3month_aip_trial) | Pro | 3 | 15 sample markets | 2027-06-13 | device | active |
-| [Chromebook Plus](https://www.google.com/chromebook/switch-to-chromebook/) | Pro | 12 | 24 listed markets | 2027-01-31 | device | active |
-| [Galaxy XR Explorer Pack UK](https://support.google.com/product-documentation/answer/17196937?hl=en-GB) | Pro | 12 | GB | 2027-10-21 | device | active |
-| [Googlebook](https://one.google.com/offer/terms-and-conditions/googlebook) | Pro | 12 | 67 listed markets | 2027-03-31 | device | active |
-| [Lenny's Product Pass](https://one.google.com/offer/terms-and-conditions/lennys-newsletter-aip-12month-trial) | Pro | 12 | 11 sample markets | 2026-12-31 | paid membership | active |
-| [University student trial – US](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/) | Pro | 12 | US | 2026-12-31 | student | active |
-| [Galaxy S26 FE / Z Flip8 / Z Fold8 / Z Fold8 Ultra](https://one.google.com/offer/terms-and-conditions/SamsungAIPro) | Pro | 6 | 11 sample markets | 2027-08-01 | device | active |
-| [Galaxy Tab S12 series – Australia](https://news.samsung.com/au/from-curiosity-to-creation-take-your-ideas-further-with-the-galaxy-tab-s12-series) | Pro | 6 | AU | 2027-08-01 | device | active |
-| [Galaxy Tab S12 series – US](https://www.samsung.com/us/tablets/galaxy-tab-s12/?cid=us_ow_app_s-members_galaxy-tab-s12-series_always-on_none_text_none_none) | Pro | 6 | US | 2027-08-01 | device | active |
-| [Pixel 11 Pro series](https://one.google.com/offer/terms-and-conditions/pixel11pro) | Pro | 6 | 11 sample markets | 2027-10-31 | device | active |
-| [SkillsFuture AI subscription – Singapore](https://ds.tpgateway.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html) | Pro | 6 | SG | Unknown | education | active |
-| [ASUS device promotion](https://www.asus.com/content/asus-googleai/) | Pro / Plus | 3 | Check local terms | 2027-09-10 | device | active |
-| [Career Certificates](https://one.google.com/offer/terms-and-conditions/google-career-certificates-2026) | Pro | 3 | VN (partial) | 2027-01-31 | education | active |
-| [Chromebook](https://www.google.com/chromebook/switch-to-chromebook/) | Pro | 3 | 24 listed markets | 2027-01-31 | device | active |
-| [OnePlus Google AI Pro promotion](https://one.google.com/offer/terms-and-conditions/oneplus_3month_trial_2025) | Pro | 3 | 11 sample markets | 2027-11-01 | device | active |
-| [vivo / iQOO Google AI trial](https://one.google.com/offer/terms-and-conditions/vivo-ai-3month) | Pro | 3 | 14 sample markets | 2027-10-02 | device | active |
-| [Xiaomi / POCO promotion](https://www.mi.com/in/support/terms/google-ai-pro/) | Pro | 3 | IN (partial) | 2027-06-12 | device | active |
-| [Google AI Pro + YouTube Premium student bundle](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/) | Pro | Varies | Check local terms | Unknown | student | active |
-| [Google AI Pro student discount](https://support.google.com/googleone/thread/460703251/updates-to-google-one-ai-student-offers-for-2026) | Pro | Varies | Check local terms | Unknown | student | active |
-| [T-Mobile T-Mix Google AI Pro On Us – US](https://www.t-mobile.com/benefits/google-ai) | Pro | Varies | US | Unknown | carrier subscription | active |
-| [University student AI Plus trial – eligible non-US markets](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/) | Plus | 12 | VN (partial) | 2026-12-31 | student | active |
-| [Infinix Google AI benefit](https://one.google.com/offer/terms-and-conditions/infinix-ai-3month) | Plus | 3 | VN (partial) | 2027-06-06 | device | active |
-| [TECNO Google AI benefit](https://one.google.com/offer/terms-and-conditions/tecno-ai-3month) | Plus | 3 | VN (partial) | 2027-06-06 | device | active |
-| [T-Mobile T-Mix Google AI Plus On Us – US](https://www.t-mobile.com/benefits/google-ai) | Plus | Varies | US | Unknown | carrier subscription | active |
-| [Galaxy XR Explorer Pack US](https://support.google.com/product-documentation/answer/16667608?hl=en) | Pro | 12 | US (partial) | 2026-12-31 | device | redeem_only |
-| [Galaxy Tab S12 series – Korea launch](https://www.samsung.com/sec/event/galaxy-tabs12/launching-promotion/app/) | Pro | 6 | KR | 2027-08-01 | device | redeem_only |
-| [Google AI Pro Perk](https://www.verizon.com/support/google-one-ai-perk-faqs/) | Pro | 6 | US (partial) | Unknown | carrier subscription | invitation_only |
-| [Skills Ignition AI Challenge 2026 – Singapore](https://grow.google/intl/en_sg/ai-challenge/) | Pro | 3 | SG | Unknown | education | invitation_only |
-| [Google One account-specific special pricing](https://one.google.com/offer/specialoffer) | Varies | Varies | Check local terms | Unknown | account | invitation_only |
-| [Google One account-specific trial](https://one.google.com/offer/freetrial) | Varies | Varies | Check local terms | Unknown | account | invitation_only |
+| Offer | Plan | Months | Market | Deadline | Conditions | Status | Redeem / how to claim | Source |
+|---|---|---:|---|---|---|---|---|---|
+| HONOR Magic V6 – selected markets | Pro | 3 | GB, SA, QA, PH (partial) | 2026-12-15 | device | expiring_soon | Claim on eligible HONOR device; see regional instructions | [Official source](https://www.honor.com/uk/phones/honor-magic-v6/) |
+| Xiaomi / POCO eligible devices – multi-market | Pro | 3 | 15 sample markets | 2027-06-13 | device | active | Google One or Gemini on eligible Xiaomi device | [Official source](https://one.google.com/offer/terms-and-conditions/xiaomi_3month_aip_trial) |
+| Chromebook Plus | Pro | 12 | 24 listed markets | 2027-01-31 | device | active | [Claim / check eligibility](https://www.google.com/intl/us/chromebook/perks/) — Chromebook Perks on eligible activated device | [Official source](https://www.google.com/chromebook/switch-to-chromebook/) |
+| Galaxy XR Explorer Pack UK | Pro | 12 | GB | 2027-10-21 | device | active | Unique code or activation link emailed within 14 days of dispatch | [Official source](https://support.google.com/product-documentation/answer/17196937?hl=en-GB) |
+| Googlebook | Pro | 12 | 67 listed markets | 2027-03-31 | device | active | My Googlebook app → Perks → Google AI Pro | [Official source](https://one.google.com/offer/terms-and-conditions/googlebook) · [Claim instructions](https://support.google.com/googlebook/answer/17149283?hl=en-PH) |
+| Lenny's Product Pass | Pro | 12 | 11 sample markets | 2026-12-31 | paid membership | active | [Claim / check eligibility](https://www.lennysproductpass.com/) — Eligible paid subscriber Product Pass | [Official source](https://one.google.com/offer/terms-and-conditions/lennys-newsletter-aip-12month-trial) |
+| University student trial – US | Pro | 12 | US | 2026-12-31 | student | active | [Claim / check eligibility](https://one.google.com/ai-student) — Verify student status on Google One | [Official source](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/) |
+| Galaxy S26 FE / Z Flip8 / Z Fold8 / Z Fold8 Ultra | Pro | 6 | 11 sample markets | 2027-08-01 | device | active | Gemini on eligible activated device | [Official source](https://one.google.com/offer/terms-and-conditions/SamsungAIPro) |
+| Galaxy Tab S12 series – Australia | Pro | 6 | AU | 2027-08-01 | device | active | Claim on eligible Galaxy Tab; follow local Samsung instructions | [Official source](https://news.samsung.com/au/from-curiosity-to-creation-take-your-ideas-further-with-the-galaxy-tab-s12-series) |
+| Galaxy Tab S12 series – US | Pro | 6 | US | 2027-08-01 | device | active | Gemini app on eligible activated Galaxy Tab → Try now | [Official source](https://www.samsung.com/us/tablets/galaxy-tab-s12/?cid=us_ow_app_s-members_galaxy-tab-s12-series_always-on_none_text_none_none) · [Claim instructions](https://www.samsung.com/us/mobile/galaxy/offers/google-ai-pro/) |
+| Pixel 11 Pro series | Pro | 6 | 11 sample markets | 2027-10-31 | device | active | Eligible Pixel device / Google One offer | [Official source](https://one.google.com/offer/terms-and-conditions/pixel11pro) |
+| SkillsFuture AI subscription – Singapore | Pro | 6 | SG | Unknown | education | active | Complete eligible course; submit email-linked request within 60 days; activate via approval email | [Official source](https://ds.tpgateway.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html) |
+| ASUS device promotion | Pro / Plus | 3 | Check local terms | 2027-09-10 | device | active | MyASUS app → eligible Google AI offer → Redeem Now | [Official source](https://www.asus.com/content/asus-googleai/) · [Claim instructions](https://www.asus.com/support/faq/1057238/) |
+| Career Certificates | Pro | 3 | VN (partial) | 2027-01-31 | education | active | Eligible course or certificate enrollment; claim through course-provided link | [Official source](https://one.google.com/offer/terms-and-conditions/google-career-certificates-2026) |
+| Chromebook | Pro | 3 | 24 listed markets | 2027-01-31 | device | active | [Claim / check eligibility](https://www.google.com/intl/us/chromebook/perks/) — Chromebook Perks on eligible activated device | [Official source](https://www.google.com/chromebook/switch-to-chromebook/) |
+| OnePlus Google AI Pro promotion | Pro | 3 | 11 sample markets | 2027-11-01 | device | active | Gemini or Google One app on eligible OnePlus device | [Official source](https://one.google.com/offer/terms-and-conditions/oneplus_3month_trial_2025) · [Claim instructions](https://www.oneplus.com/us/15) |
+| vivo / iQOO Google AI trial | Pro | 3 | 14 sample markets | 2027-10-02 | device | active | Claim on eligible vivo / iQOO device; see local instructions | [Official source](https://one.google.com/offer/terms-and-conditions/vivo-ai-3month) · [Claim instructions](https://www.vivo.com/vn/content/GoogleOne) |
+| Xiaomi / POCO promotion | Pro | 3 | IN (partial) | 2027-06-12 | device | active | Gemini or Google One app on eligible Xiaomi / POCO device | [Official source](https://www.mi.com/in/support/terms/google-ai-pro/) |
+| Google AI Pro + YouTube Premium student bundle | Pro | Varies | Check local terms | Unknown | student | active | [Claim / check eligibility](https://one.google.com/ai-student) — Verify student status on Google One | [Official source](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/) |
+| Google AI Pro student discount | Pro | Varies | Check local terms | Unknown | student | active | [Claim / check eligibility](https://one.google.com/ai-student) — Verify student status on Google One | [Official source](https://support.google.com/googleone/thread/460703251/updates-to-google-one-ai-student-offers-for-2026) |
+| T-Mobile T-Mix Google AI Pro On Us – US | Pro | Varies | US | Unknown | carrier subscription | active | [Claim / check eligibility](https://www.t-mobile.com/account-hub/benefits/manage-pdp?family=Google%20AI) — Authorized account holder selects available T-Mix Picks under Benefits & subscriptions, then activates with Google | [Official source](https://www.t-mobile.com/benefits/google-ai) |
+| University student AI Plus trial – eligible non-US markets | Plus | 12 | VN (partial) | 2026-12-31 | student | active | [Claim / check eligibility](https://one.google.com/ai-student) — Verify student status on Google One | [Official source](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/) |
+| Infinix Google AI benefit | Plus | 3 | VN (partial) | 2027-06-06 | device | active | Gemini or Google One app on eligible Infinix device | [Official source](https://one.google.com/offer/terms-and-conditions/infinix-ai-3month) · [Claim instructions](https://www.infinixmobility.com/learn/Infinix-Users-Can-Now-Get) |
+| TECNO Google AI benefit | Plus | 3 | VN (partial) | 2027-06-06 | device | active | Gemini or Google One app on eligible TECNO device | [Official source](https://one.google.com/offer/terms-and-conditions/tecno-ai-3month) · [Claim instructions](https://www.prnewswire.com/news-releases/tecno-users-can-now-get-3-months-of-google-ai-plus-at-no-cost-on-eligible-device-302789977.html) |
+| T-Mobile T-Mix Google AI Plus On Us – US | Plus | Varies | US | Unknown | carrier subscription | active | [Claim / check eligibility](https://www.t-mobile.com/account-hub/benefits/manage-pdp?family=Google%20AI) — Authorized account holder selects available T-Mix Picks under Benefits & subscriptions, then activates with Google | [Official source](https://www.t-mobile.com/benefits/google-ai) |
+| Galaxy XR Explorer Pack US | Pro | 12 | US (partial) | 2026-12-31 | device | redeem_only | Use unique redemption link or code sent by email | [Official source](https://support.google.com/product-documentation/answer/16667608?hl=en) · [Claim instructions](https://support.google.com/product-documentation/answer/16667608?hl=en-MM) |
+| Galaxy Tab S12 series – Korea launch | Pro | 6 | KR | 2027-08-01 | device | redeem_only | Gemini app on qualifying launch-purchase device | [Official source](https://www.samsung.com/sec/event/galaxy-tabs12/launching-promotion/app/) |
+| Google AI Pro Perk | Pro | 6 | US (partial) | Unknown | carrier subscription | invitation_only | My Verizon app → eligible Google AI Pro perk | [Official source](https://www.verizon.com/support/google-one-ai-perk-faqs/) |
+| Skills Ignition AI Challenge 2026 – Singapore | Pro | 3 | SG | Unknown | education | invitation_only | Selected participants use personal Gmail and provided instructions | [Official source](https://grow.google/intl/en_sg/ai-challenge/) |
+| Google One account-specific special pricing | Varies | Varies | Check local terms | Unknown | account | invitation_only | Check offer shown in signed-in Google One account | [Official source](https://one.google.com/offer/specialoffer) · [Claim instructions](https://support.google.com/googleone/thread/477397417) |
+| Google One account-specific trial | Varies | Varies | Check local terms | Unknown | account | invitation_only | Check offer shown in signed-in Google One account | [Official source](https://one.google.com/offer/freetrial) · [Claim instructions](https://support.google.com/googleone/thread/477397417) |
 
 ## Candidates requiring verification (13)
 
-| Offer | Plan | Months | Market | Deadline | Conditions | Status |
-|---|---|---:|---|---|---|---|
-| [EE One Up Google AI Plus reward – UK](https://webaem-pike-integration.ps.intdigital.ee.co.uk/help/ee-one/about-ee-one-up) | Plus | 6 | GB | Unknown | carrier subscription | unverified |
-| [Google AI Ultra introductory discount – US](https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025/) | Ultra | 3 | US | Unknown | account | unverified |
-| [MoMo Gemini discount](https://www.momo.vn/tin-tuc/khuyen-mai/nhan-1-thang-gemini-plus-pro-ultra-sieu-hoi-chi-9135) | Plus / Pro / Ultra | 1 | VN (partial) | Unknown | paid discount | unverified |
-| [Jio Business](https://www.jio.com/business/offer/google-gemini/) | Pro | 18 | IN (partial) | Unknown | carrier subscription | unverified |
-| [JioHome Quarterly](https://www.jio.com/jcms/en-in/fiber/jiohome-quarterly-plans-cricket-season-packs/) | Pro | 18 | IN (partial) | Unknown | carrier subscription | unverified |
-| [HONOR 600 Pro – UK](https://www.honor.com/uk/phones/honor-600-pro/buy/) | Pro | 3 | GB | Unknown | device | unverified |
-| [OPPO Find X10 Pro Max – Saudi Arabia](https://www.oppo.com/sa-en/store/events/instructionsforstandardgifts) | Pro | 3 | SA (partial) | Unknown | device | unverified |
-| [Reno16 series GCC](https://www.oppo.com/ae/newsroom/press/oppo-unveils-reno16-series-in-gcc/) | Pro | 3 | Check local terms | Unknown | device | unverified |
-| [Unbranded trial](https://one.google.com/offer/terms-and-conditions/3-month-unbranded-AIP-2024) | Pro | 3 | VN (partial) | 2027-07-01 | account | unverified |
-| [Internshala Google AI Plus trial – India](https://one.google.com/offer/terms-and-conditions/internshala-aiplus-12month-trial-2026) | Plus | 12 | IN | 2027-07-11 | education | unverified |
-| [Google AI Plus introductory discount – India](https://blog.google/intl/en-in/company-news/technology/do-more-with-ai-for-less-google-ai-plus-now-in-india/) | Plus | 6 | IN | Unknown | account | unverified |
-| [Google AI Plus introductory discount – Indonesia](https://blog.google/intl/id-id/company-news/technology/lakukan-lebih-banyak-dengan-ai-pertama-di-dunia-google-ai-plus-kini-tersedia-di-indonesia/) | Plus | 6 | ID | Unknown | account | unverified |
-| [Google AI Plus introductory discount – US](https://blog.google/products-and-platforms/products/google-one/google-ai-plus-availability/) | Plus | 2 | US | Unknown | account | unverified |
+| Offer | Plan | Months | Market | Deadline | Conditions | Status | Redeem / how to claim | Source |
+|---|---|---:|---|---|---|---|---|---|
+| EE One Up Google AI Plus reward – UK | Plus | 6 | GB | Unknown | carrier subscription | unverified | Unverified — EE app Rewards / EE Marketplace | [Official source](https://webaem-pike-integration.ps.intdigital.ee.co.uk/help/ee-one/about-ee-one-up) |
+| Google AI Ultra introductory discount – US | Ultra | 3 | US | Unknown | account | unverified | No verified claim route | [Official source](https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025/) |
+| MoMo Gemini discount | Plus / Pro / Ultra | 1 | VN (partial) | Unknown | paid discount | unverified | Unverified — Check eligible MoMo promotion in app; claim route not verified | [Official source](https://www.momo.vn/tin-tuc/khuyen-mai/nhan-1-thang-gemini-plus-pro-ultra-sieu-hoi-chi-9135) |
+| Jio Business | Pro | 18 | IN (partial) | Unknown | carrier subscription | unverified | No verified claim route | [Official source](https://www.jio.com/business/offer/google-gemini/) |
+| JioHome Quarterly | Pro | 18 | IN (partial) | Unknown | carrier subscription | unverified | No verified claim route | [Official source](https://www.jio.com/jcms/en-in/fiber/jiohome-quarterly-plans-cricket-season-packs/) |
+| HONOR 600 Pro – UK | Pro | 3 | GB | Unknown | device | unverified | Unverified — Check offer on eligible HONOR device; claim route not verified | [Official source](https://www.honor.com/uk/phones/honor-600-pro/buy/) |
+| OPPO Find X10 Pro Max – Saudi Arabia | Pro | 3 | SA (partial) | Unknown | device | unverified | Unverified — Google One app on eligible device | [Official source](https://www.oppo.com/sa-en/store/events/instructionsforstandardgifts) |
+| Reno16 series GCC | Pro | 3 | Check local terms | Unknown | device | unverified | No verified claim route | [Official source](https://www.oppo.com/ae/newsroom/press/oppo-unveils-reno16-series-in-gcc/) |
+| Unbranded trial | Pro | 3 | VN (partial) | 2027-07-01 | account | unverified | No verified claim route | [Official source](https://one.google.com/offer/terms-and-conditions/3-month-unbranded-AIP-2024) |
+| Internshala Google AI Plus trial – India | Plus | 12 | IN | 2027-07-11 | education | unverified | Unverified — Eligible Internshala customer account | [Official source](https://one.google.com/offer/terms-and-conditions/internshala-aiplus-12month-trial-2026) |
+| Google AI Plus introductory discount – India | Plus | 6 | IN | Unknown | account | unverified | No verified claim route | [Official source](https://blog.google/intl/en-in/company-news/technology/do-more-with-ai-for-less-google-ai-plus-now-in-india/) |
+| Google AI Plus introductory discount – Indonesia | Plus | 6 | ID | Unknown | account | unverified | No verified claim route | [Official source](https://blog.google/intl/id-id/company-news/technology/lakukan-lebih-banyak-dengan-ai-pertama-di-dunia-google-ai-plus-kini-tersedia-di-indonesia/) |
+| Google AI Plus introductory discount – US | Plus | 2 | US | Unknown | account | unverified | No verified claim route | [Official source](https://blog.google/products-and-platforms/products/google-one/google-ai-plus-availability/) |
 
 ## Historical and closed offers (5)
 
-| Offer | Plan | Months | Market | Deadline | Conditions | Status |
-|---|---|---:|---|---|---|---|
-| [Jio Unlimited 5G](https://www.jio.com/help/faq/mobile/offers/google-gemini-offer/what-is-the-google-gemini-offer-from-jio/) | Pro | 18 | IN (partial) | Unknown | carrier subscription | closed |
-| [Handshake summer Google AI Plus trial – US](https://joinhandshake.com/blog/students/handshake-google-ai-plus-2026/) | Plus | 12 | US | 2027-06-08 | student | closed |
-| [Pixel 10 Pro / XL / Fold trial (2025)](https://support.google.com/pixelphone/answer/13529884?hl=en) | Pro | 12 | Check local terms | 2026-10-31 | device | expired |
-| [Pixel 10 Pro Fold – Japan (2025)](https://support.google.com/pixelphone/answer/13529884?hl=en) | Pro | 6 | JP | 2026-10-31 | device | expired |
-| [HONOR Magic8 Pro – Singapore](https://www.honor.com/sg/phones/honor-magic8-pro/) | Pro | 3 | SG | Unknown | device | expired |
+| Offer | Plan | Months | Market | Deadline | Conditions | Status | Redeem / how to claim | Source |
+|---|---|---:|---|---|---|---|---|---|
+| Jio Unlimited 5G | Pro | 18 | IN (partial) | Unknown | carrier subscription | closed | Closed / expired | [Official source](https://www.jio.com/help/faq/mobile/offers/google-gemini-offer/what-is-the-google-gemini-offer-from-jio/) |
+| Handshake summer Google AI Plus trial – US | Plus | 12 | US | 2027-06-08 | student | closed | Closed / expired | [Official source](https://joinhandshake.com/blog/students/handshake-google-ai-plus-2026/) |
+| Pixel 10 Pro / XL / Fold trial (2025) | Pro | 12 | Check local terms | 2026-10-31 | device | expired | Closed / expired | [Official source](https://support.google.com/pixelphone/answer/13529884?hl=en) |
+| Pixel 10 Pro Fold – Japan (2025) | Pro | 6 | JP | 2026-10-31 | device | expired | Closed / expired | [Official source](https://support.google.com/pixelphone/answer/13529884?hl=en) |
+| HONOR Magic8 Pro – Singapore | Pro | 3 | SG | Unknown | device | expired | Closed / expired | [Official source](https://www.honor.com/sg/phones/honor-magic8-pro/) |
 
 ## Eligibility notes
 
