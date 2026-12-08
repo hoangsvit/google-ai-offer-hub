@@ -1,7 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
-import {compareOffers,renderReadme} from "./generate-readme.mjs";
+import {compareOffers,renderReadme,redeemCell} from "./generate-readme.mjs";
 const catalog=JSON.parse(await readFile(new URL("../data/offers.json",import.meta.url),"utf8"));
 const sample={id:"a",title:"Alpha",status:"active",added_at:"2026-12-03",plan:"Pro",duration_months:3};
 test("README ordering uses status, added date, plan, duration, title, ID",()=>{
@@ -25,5 +25,14 @@ test("README is reproducible, complete and independent of JSON record order",asy
  const expected=renderReadme(catalog);
  assert.equal(expected,await readFile(new URL("../README.md",import.meta.url),"utf8"));
  assert.equal(expected,renderReadme({...catalog,offers:[...catalog.offers].reverse()}));
- assert.equal(expected.split("\n").filter(line=>line.startsWith("| [")).length,catalog.offers.length);
+ assert.equal(expected.split("\n").filter(line=>line.startsWith("| ")&&line.includes("[Official source](")).length,catalog.offers.length);
+});
+
+test("claim routes never fall back to terms or enable archived and unverified offers",()=>{
+ const o={status:"active",source_url:"https://one.google.com/offer/terms-and-conditions/example",redeem_url:null,redemption_method:null};
+ assert.equal(redeemCell(o),"No public claim link confirmed");
+ assert.equal(redeemCell({...o,redemption_method:"MyASUS"}),"MyASUS");
+ assert.match(redeemCell({...o,redeem_url:"https://one.google.com/ai-student"}),/Claim \/ check eligibility/);
+ assert.equal(redeemCell({...o,status:"expired",redeem_url:"https://one.google.com/ai-student"}),"Closed / expired");
+ assert.equal(redeemCell({...o,status:"unverified",redeem_url:"https://one.google.com/ai-student"}),"No verified claim route");
 });
