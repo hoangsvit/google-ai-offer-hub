@@ -66,7 +66,7 @@
       "minimum_age": 18,
       "new_user_only": null,
       "verification_method": "SheerID",
-      "redemption_method": null,
+      "redemption_method": "Verify student status on Google One",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -259,7 +259,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "My Googlebook app → Perks → Google AI Pro",
       "redemption_limit": null,
       "auto_renew": null,
       "family_sharing": null,
@@ -270,7 +270,8 @@
       "notes": "Google terms list eligible countries. US Google Store specifies eligible Googlebook purchase and activation on or after October 1, 2026; local terms apply.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://support.google.com/googlebook/answer/17149283?hl=en-PH"
     },
     {
       "id": "asus",
@@ -296,7 +297,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": "MyASUS",
+      "redemption_method": "MyASUS app → eligible Google AI offer → Redeem Now",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -307,7 +308,8 @@
       "notes": "Eligible 2025–2027 laptops in supported markets; plan depends on model. Promotion runs through August 9, 2027; redeem before September 10. Standard subscription charge after trial.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.asus.com/support/faq/1057238/"
     },
     {
       "id": "chromebook",
@@ -464,7 +466,7 @@
       "minimum_age": 18,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Claim on eligible HONOR device; see regional instructions",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -515,7 +517,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Gemini or Google One app on eligible Infinix device",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -527,7 +529,8 @@
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
       "redeem_deadline_at": "2027-06-06T15:00:00+07:00",
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.infinixmobility.com/learn/Infinix-Users-Can-Now-Get"
     },
     {
       "id": "pixel11pro",
@@ -677,7 +680,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Gemini or Google One app on eligible TECNO device",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -688,7 +691,8 @@
       "notes": "Eligible devices purchased during the published window in supported markets; manufacturer identifies the plan as AI Plus 2 TB. Check local terms.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.prnewswire.com/news-releases/tecno-users-can-now-get-3-months-of-google-ai-plus-at-no-cost-on-eligible-device-302789977.html"
     },
     {
       "id": "xiaomi",
@@ -716,7 +720,7 @@
       "minimum_age": 18,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Gemini or Google One app on eligible Xiaomi / POCO device",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -727,7 +731,8 @@
       "notes": "India official terms: purchase and activate qualifying device and redeem by 23:59 local time on June 12, 2027. Valid payment method; renewal at local monthly price. Returning device may cancel subscription.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.mi.com/in/support/terms/google-ai-pro/"
     },
     {
       "id": "vivo",
@@ -778,7 +783,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Claim on eligible vivo / iQOO device; see local instructions",
       "redemption_limit": 1,
       "auto_renew": true,
       "family_sharing": null,
@@ -789,7 +794,8 @@
       "notes": "Google lists a broad set of eligible markets; this country list is partial. One redemption, no stacking; existing higher-tier, non-manager family, affiliate and add-on subscribers excluded. Korea requires renewal consent.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.vivo.com/vn/content/GoogleOne"
     },
     {
       "id": "oppo",
@@ -858,7 +864,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "My Verizon app → eligible Google AI Pro perk",
       "redemption_limit": null,
       "auto_renew": null,
       "family_sharing": null,
@@ -869,7 +875,8 @@
       "notes": "Verizon advertises 6 free months to qualifying customers with offer displayed; $10 monthly after. Confirm eligibility in My Verizon. Deadline not published.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.verizon.com/support/google-one-ai-perk-faqs/"
     },
     {
       "id": "galaxy-xr-uk",
@@ -938,7 +945,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Use unique redemption link or code sent by email",
       "redemption_limit": null,
       "auto_renew": null,
       "family_sharing": null,
@@ -949,7 +956,8 @@
       "notes": "Reported purchase window 2026-04-01 to 2026-06-30; redemption only for qualifying buyers.",
       "last_verified_at": null,
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://support.google.com/product-documentation/answer/16667608?hl=en-MM"
     },
     {
       "id": "jio",
@@ -1016,7 +1024,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Check eligible MoMo promotion in app; claim route not verified",
       "redemption_limit": null,
       "auto_renew": null,
       "family_sharing": null,
@@ -1180,7 +1188,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Gemini or Google One app on eligible OnePlus device",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -1192,7 +1200,8 @@
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
       "redeem_deadline_at": "2027-11-01T23:59:59-07:00",
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.oneplus.com/us/15"
     },
     {
       "id": "students-plus",
@@ -1220,7 +1229,7 @@
       "minimum_age": 18,
       "new_user_only": null,
       "verification_method": "SheerID",
-      "redemption_method": null,
+      "redemption_method": "Verify student status on Google One",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -1257,7 +1266,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": "SheerID",
-      "redemption_method": null,
+      "redemption_method": "Verify student status on Google One",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -1294,7 +1303,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": "SheerID",
-      "redemption_method": null,
+      "redemption_method": "Verify student status on Google One",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -1336,7 +1345,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Gemini app on eligible activated Galaxy Tab → Try now",
       "redemption_limit": null,
       "auto_renew": null,
       "family_sharing": null,
@@ -1347,7 +1356,8 @@
       "notes": "Eligible device purchase and activation Aug 1 2026–Aug 1 2027.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://www.samsung.com/us/mobile/galaxy/offers/google-ai-pro/"
     },
     {
       "id": "galaxy-tab-s12-au",
@@ -1378,7 +1388,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Claim on eligible Galaxy Tab; follow local Samsung instructions",
       "redemption_limit": null,
       "auto_renew": null,
       "family_sharing": null,
@@ -1420,7 +1430,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Gemini app on qualifying launch-purchase device",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -1543,7 +1553,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Check offer on eligible HONOR device; claim route not verified",
       "redemption_limit": null,
       "auto_renew": null,
       "family_sharing": null,
@@ -1777,7 +1787,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Check offer shown in signed-in Google One account",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -1788,7 +1798,8 @@
       "notes": "General terms updated November 17, 2026. New members and eligible upgrades in supported countries; actual plan, duration and price depend on offer shown at checkout.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://support.google.com/googleone/thread/477397417"
     },
     {
       "id": "google-one-targeted-discount",
@@ -1814,7 +1825,7 @@
       "minimum_age": null,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": null,
+      "redemption_method": "Check offer shown in signed-in Google One account",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -1825,7 +1836,8 @@
       "notes": "General special pricing terms; no universal discount or duration. Only use if offered by official account checkout.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "added_at": "2026-12-03"
+      "added_at": "2026-12-03",
+      "redemption_source_url": "https://support.google.com/googleone/thread/477397417"
     },
     {
       "id": "internshala-india-2026",
