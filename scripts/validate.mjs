@@ -18,10 +18,11 @@ for (const o of offers) {
  if(typeof o.countries_complete!=="boolean") errors.push("Invalid countries_complete: "+o.id);
  if(o.countries_complete===true&&(!Array.isArray(o.countries)||!o.countries.length)) errors.push("Complete country list missing: "+o.id);
  if(o.starts_at&&o.ends_at&&o.ends_at<o.starts_at) errors.push("Campaign ends before start: "+o.id);
- for (const key of ["source_url","redeem_url"]) {
-  if (key==="redeem_url" && !o[key]) continue;
+ for (const key of ["source_url","redeem_url","redemption_source_url"]) {
+  if (key!=="source_url" && !o[key]) continue;
   try { if (new URL(o[key]).protocol!=="https:") throw Error(); } catch { errors.push("Invalid "+key+": "+o.id); }
  }
+ if(o.redeem_url && (/\/offer\/(?:terms-and-conditions(?:\/|$)|freetrial(?:[?#]|$)|specialoffer(?:[?#]|$))/.test(o.redeem_url))) errors.push("Terms URL cannot be a redeem URL: "+o.id);
  if (o.duration_months!==null && (!Number.isInteger(o.duration_months)||o.duration_months<=0)) errors.push("Invalid duration: "+o.id);
  if (o.countries!==null && (!Array.isArray(o.countries)||o.countries.some(c=>!(/^[A-Z]{2}$/.test(c))))) errors.push("Invalid countries: "+o.id);
  if (o.offer_price!==null && (typeof o.offer_price!=="number"||o.offer_price<0)) errors.push("Invalid price: "+o.id);
