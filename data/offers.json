@@ -37,7 +37,8 @@
       "status": "unverified",
       "notes": "Eligible account; terms page is not a redemption URL.",
       "last_verified_at": null,
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "students",
@@ -75,7 +76,8 @@
       "status": "active",
       "notes": "Eligible US college students; verify active student status through SheerID, then complete subscription with a payment method. Previous trials may be replaced.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "career-certificates",
@@ -113,7 +115,8 @@
       "status": "active",
       "notes": "Google terms updated November 9, 2026 establish January 31, 2027 deadline. Coursera partner page separately advertises December 31, 2026 11:59 PM PT; check the deadline associated with your issued offer. Course access may require payment. Vietnam among listed countries; list is incomplete. Official partner entry https://www.coursera.org/google-career-certificates . No public universal activation link.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "lennys",
@@ -161,7 +164,8 @@
       "status": "active",
       "notes": "Annual or Insider paid membership required; availability depends on membership and product inventory. Google terms give December 31, 2026 at 00:00 UTC-08:00; partner article lists a later time, so follow the earlier deadline. Countries are a verified subset. No stacking. Partner: https://www.lennysnewsletter.com/p/new-a-free-year-of-cursor-google",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "googlebook",
@@ -265,7 +269,8 @@
       "status": "active",
       "notes": "Google terms list eligible countries. US Google Store specifies eligible Googlebook purchase and activation on or after October 1, 2026; local terms apply.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "asus",
@@ -301,7 +306,8 @@
       "status": "active",
       "notes": "Eligible 2025–2027 laptops in supported markets; plan depends on model. Promotion runs through August 9, 2027; redeem before September 10. Standard subscription charge after trial.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "chromebook",
@@ -362,7 +368,8 @@
       "status": "active",
       "notes": "Official Google page confirms eligible purchase and activation from 2024-10-01; redeem by January 31, 2027 at 11:59pm PT (February 1 UTC). Payment method required; local renewal price applies. Check model-specific perks.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "chromebook-plus",
@@ -423,7 +430,8 @@
       "status": "active",
       "notes": "Official Google page confirms eligible purchase and activation from 2024-05-28; redeem by January 31, 2027 at 11:59pm PT (February 1 UTC). Payment method required; local renewal price applies. Check model-specific perks.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "honor",
@@ -466,7 +474,8 @@
       "status": "expiring_soon",
       "notes": "Official UK, Saudi Arabia, Qatar and Philippines pages specify December 15, 2026; other regions may differ. Confirm local eligibility. Returning the device may cancel the subscription. Standard renewal price applies. https://www.honor.com/sa-en/phones/honor-magic-v6/ ; https://www.honor.com/qa/phones/honor-magic-v6/ ; https://www.honor.com/ph/phones/honor-magic-v6/",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "infinix",
@@ -517,7 +526,8 @@
       "notes": "Official Google terms confirm a three-month trial and payment method. Device list from Google One community directory; confirm exact model and market against terms.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "redeem_deadline_at": "2027-06-06T15:00:00+07:00"
+      "redeem_deadline_at": "2027-06-06T15:00:00+07:00",
+      "added_at": "2026-12-03"
     },
     {
       "id": "pixel11pro",
@@ -569,7 +579,8 @@
       "status": "active",
       "notes": "Google One terms: qualifying purchase August 11, 2026–October 31, 2027; redeem by October 31, 2027 at 01:00 UTC-07:00. Pixel Help instead lists 11:59pm PT; follow the earlier terms deadline. Country list is a verified subset. No stacking; Korean renewal needs confirmation. Use Gemini or Google One on eligible device.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "samsung",
@@ -622,7 +633,8 @@
       "status": "active",
       "notes": "Google terms specify purchase July 17, 2026–August 2, 2027 and redemption by August 1, 2027 23:59:59 UTC-07:00; Samsung local purchase/activation windows may differ. Country list is a verified subset; no stacking. Standard renewal; Korean consent required.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "tecno",
@@ -675,7 +687,8 @@
       "status": "active",
       "notes": "Eligible devices purchased during the published window in supported markets; manufacturer identifies the plan as AI Plus 2 TB. Check local terms.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "xiaomi",
@@ -713,7 +726,8 @@
       "status": "active",
       "notes": "India official terms: purchase and activate qualifying device and redeem by 23:59 local time on June 12, 2027. Valid payment method; renewal at local monthly price. Returning device may cancel subscription.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "vivo",
@@ -774,7 +788,8 @@
       "status": "active",
       "notes": "Google lists a broad set of eligible markets; this country list is partial. One redemption, no stacking; existing higher-tier, non-manager family, affiliate and add-on subscribers excluded. Korea requires renewal consent.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "oppo",
@@ -814,7 +829,8 @@
       "status": "unverified",
       "notes": "Official OPPO guide confirms 3 free months for users who have never subscribed to Google AI. No fixed expiry published; check actual availability.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "verizon",
@@ -852,7 +868,8 @@
       "status": "invitation_only",
       "notes": "Verizon advertises 6 free months to qualifying customers with offer displayed; $10 monthly after. Confirm eligibility in My Verizon. Deadline not published.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "galaxy-xr-uk",
@@ -892,7 +909,8 @@
       "status": "active",
       "notes": "UK purchases from Samsung.com or Samsung Experience Store July 8, 2026–October 21, 2027; AI Pro redeem by October 21, 2027. Private redemption links distributed by email.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "galaxy-xr-us",
@@ -930,7 +948,8 @@
       "status": "redeem_only",
       "notes": "Reported purchase window 2026-04-01 to 2026-06-30; redemption only for qualifying buyers.",
       "last_verified_at": null,
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "jio",
@@ -968,7 +987,8 @@
       "status": "closed",
       "notes": "Previously eligible 5G plans; reported closed to new enrollment.",
       "last_verified_at": null,
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "momo",
@@ -1006,7 +1026,8 @@
       "status": "unverified",
       "notes": "Reported from VND 13,000 for first month; exact tier prices unknown; link MoMo to app store.",
       "last_verified_at": null,
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "jio-business",
@@ -1044,7 +1065,8 @@
       "status": "unverified",
       "notes": "Historical partner page advertised 18 months, but the official Jio Business URL redirected to page not found on December 8, 2026. New enrollment cannot be confirmed; keep unverified.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "jiohome",
@@ -1082,7 +1104,8 @@
       "status": "unverified",
       "notes": "Qualifying home plans; current enrollment unknown.",
       "last_verified_at": null,
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "oppo-reno16",
@@ -1118,7 +1141,8 @@
       "status": "unverified",
       "notes": "Eligible GCC devices; exact markets and deadline need review.",
       "last_verified_at": null,
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "oneplus",
@@ -1167,7 +1191,8 @@
       "notes": "Google's terms specify November 1, 2027 23:59:59 UTC-07. Some product pages display older deadlines. Confirm exact device eligibility in Google terms; country list is partial.",
       "last_verified_at": "2026-12-03",
       "redemption_tested": false,
-      "redeem_deadline_at": "2027-11-01T23:59:59-07:00"
+      "redeem_deadline_at": "2027-11-01T23:59:59-07:00",
+      "added_at": "2026-12-03"
     },
     {
       "id": "students-plus",
@@ -1205,7 +1230,8 @@
       "status": "active",
       "notes": "Eligible students in 140+ markets; Vietnam confirmed by Google Vietnam: https://vietnamese.googleblog.com/2026/08/mua-tuu-truong-2026-google-mang-en-1.html?m=0 . Full country list not imported; use local official student checkout.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "students-pro-discount",
@@ -1241,7 +1267,8 @@
       "status": "active",
       "notes": "Discounted paid plan outside US for up to four years; annual reverification; local price and eligible market vary.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "students-pro-youtube",
@@ -1277,7 +1304,8 @@
       "status": "active",
       "notes": "Paid student bundle advertised up to 70% off and up to four years, annual reverification; country and price vary.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "galaxy-tab-s12-us",
@@ -1318,7 +1346,8 @@
       "status": "active",
       "notes": "Eligible device purchase and activation Aug 1 2026–Aug 1 2027.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "galaxy-tab-s12-au",
@@ -1359,7 +1388,8 @@
       "status": "active",
       "notes": "Eligible new devices; advertised AUD 197.94 value.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "galaxy-tab-s12-kr",
@@ -1400,7 +1430,8 @@
       "status": "redeem_only",
       "notes": "Launch purchase window Oct 7–31, 2026; eligible buyers register in Gemini by Aug 1, 2027.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "pixel10-pro-archive",
@@ -1440,7 +1471,8 @@
       "status": "expired",
       "notes": "Historical campaign; Japan Pixel 10 Pro Fold variant offered 6 months instead.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "pixel10-fold-jp-archive",
@@ -1480,7 +1512,8 @@
       "status": "expired",
       "notes": "Historical Japan-specific six-month trial.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "honor-600-pro-uk",
@@ -1520,7 +1553,8 @@
       "status": "unverified",
       "notes": "Official product page advertises three free months; redemption deadline not confirmed.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "honor-magic8-pro-sg",
@@ -1560,7 +1594,8 @@
       "status": "expired",
       "notes": "Product terms explicitly state campaign ends November 25, 2026. Historical listing.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "plus-us-launch",
@@ -1598,7 +1633,8 @@
       "status": "unverified",
       "notes": "January 27, 2026 launch announcement: 50% off first two months; current availability unconfirmed.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "plus-in-launch",
@@ -1636,7 +1672,8 @@
       "status": "unverified",
       "notes": "December 10, 2025 launch offer; INR 199/month for six months, current availability unconfirmed.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "plus-id-launch",
@@ -1674,7 +1711,8 @@
       "status": "unverified",
       "notes": "Launch promotion: 50% off first six months; current availability unconfirmed.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "ultra-us-launch",
@@ -1712,7 +1750,8 @@
       "status": "unverified",
       "notes": "May 2025 launch pricing: 50% off first three months. Historical advertised price; do not assume current pricing or eligibility.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "google-one-targeted-trial",
@@ -1748,7 +1787,8 @@
       "status": "invitation_only",
       "notes": "General terms updated November 17, 2026. New members and eligible upgrades in supported countries; actual plan, duration and price depend on offer shown at checkout.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "google-one-targeted-discount",
@@ -1784,7 +1824,8 @@
       "status": "invitation_only",
       "notes": "General special pricing terms; no universal discount or duration. Only use if offered by official account checkout.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "internshala-india-2026",
@@ -1822,7 +1863,8 @@
       "status": "unverified",
       "notes": "Google terms confirm 12 months at no charge, deadline July 11, 2027 at 00:00 IST, eligible Indian Internshala customers and qualifying payment method. Partner entry https://internshala.com/google-gemini-ai-plus could not be independently opened; current issuance is not verified. Trials cannot stack.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "handshake-us-2026",
@@ -1860,7 +1902,8 @@
       "status": "closed",
       "notes": "Handshake explicitly ended new claims on August 21, 2026 despite Google terms listing a June 8, 2027 redemption deadline. Do not assume new availability. https://joinhandshake.com/blog/students/handshake-google-ai-plus-2026/",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "skillsfuture-sg-2026",
@@ -1898,7 +1941,8 @@
       "status": "active",
       "notes": "Singapore citizens 18+ completing eligible Free AI sub-labelled course ending September 16, 2026 or later. Course may have separate fees. Choose one AI subscription only. YouTube Premium Lite excluded. Google guide: https://grow.google/intl/en_sg/redeem-google-ai-pro/ . Personal activation link is emailed, not public.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "skills-ignition-sg-2026",
@@ -1936,7 +1980,8 @@
       "status": "invitation_only",
       "notes": "Selected challenge participants aged 18+ physically in Singapore receive trial; targeted at final-year students, jobseekers and mid-career professionals in specified fields. Current application availability not established; no public direct activation link.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "tmobile-tmix-plus-us",
@@ -1974,7 +2019,8 @@
       "status": "active",
       "notes": "No additional charge when included through eligible T-Mix Picks; paid mobile plan required. Number of Picks and ongoing availability depend on plan and account standing. Annual reselection applies; not a fixed-term free trial. Other plans may offer a paid add-on starting at $9.99/month, exact tier-specific pricing not verified.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "tmobile-tmix-pro-us",
@@ -2012,7 +2058,8 @@
       "status": "active",
       "notes": "No additional charge when included through eligible T-Mix Picks; paid mobile plan required. Number of Picks and ongoing availability depend on plan and account standing. Annual reselection applies; not a fixed-term free trial. Other plans may offer a paid add-on starting at $9.99/month, exact tier-specific pricing not verified.",
       "last_verified_at": "2026-12-03",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-03"
     },
     {
       "id": "xiaomi-poco-multimarket-2025",
@@ -2078,7 +2125,8 @@
       "status": "active",
       "notes": "Google terms cover eligible model numbers and multiple countries; listed countries are a verified subset (India-specific offer is listed separately). Redeem by June 13, 2027 at 00:59:59 UTC-07:00. Xiaomi Vietnam confirms 3 months Pro with 5 TB on Xiaomi 18 Pro and Pro Max: https://www.mi.com/vn/product/xiaomi-18-pro/ . No stacking; valid payment and eligible purchase required.",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-08"
     },
     {
       "id": "ee-one-up-plus-uk-2026",
@@ -2116,7 +2164,8 @@
       "status": "unverified",
       "notes": "EE help variant describes six months for EE One customers and £4.49/month from month seven, but the canonical EE help page currently omits this reward. Exact claim deadline and availability are unconfirmed; check the official EE app. https://ee.co.uk/help/ee-one/about-ee-one-up",
       "last_verified_at": "2026-12-08",
-      "redemption_tested": false
+      "redemption_tested": false,
+      "added_at": "2026-12-08"
     }
   ],
   "benefits_policy_url": "https://support.google.com/googleone/answer/16105039?hl=en",

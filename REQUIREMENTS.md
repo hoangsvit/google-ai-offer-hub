@@ -14,7 +14,8 @@ Display legitimate Google AI Plus, Pro and Ultra promotions worldwide. No blog, 
 - No articles or blog pages.
 
 ## Data quality
-- JSON catalog; stable unique IDs, separate campaign versions and markets when their terms differ.
+- JSON catalog; stable unique IDs, separate campaign versions and markets when their terms differ. Set `added_at` to the actual date first added (Asia/Ho_Chi_Minh); never overwrite it on verification.
+- Generate README with `npm run readme` after catalog changes. CI tests enforce deterministic sorting and exact README synchronization.
 - Fields: title, partner, plan, storage_gb, duration_months, offer_type, offer_price, original_price, renewal_price, currency, countries, excluded_countries, countries_complete, eligible_devices, purchase_required, payment_required, student_required, new_user_only, minimum_age, verification_method, redemption_method, redemption_limit, auto_renew, family_sharing, starts_at, ends_at, redeem_before, reported_deadline, source_url, terms_url, offer_url, redeem_url, status, last_verified_at, notes, redemption_tested.
 - Unknown facts are null; distinguish promotional price from required hardware or membership costs. Never infer redeemability from a live URL.
 - Keep source evidence and dates; distinguish a community directory from official terms. Verify local conditions and time zones. Do not claim successful redemption without evidence.
