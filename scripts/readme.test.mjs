@@ -1,7 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
-import {compareOffers,renderReadme,redeemCell} from "./generate-readme.mjs";
+import {compareOffers,renderReadme,redeemCell,offerFee,marketCell,requirementCell} from "./generate-readme.mjs";
 const catalog=JSON.parse(await readFile(new URL("../data/offers.json",import.meta.url),"utf8"));
 const sample={id:"a",title:"Alpha",status:"active",added_at:"2026-12-03",plan:"Pro",duration_months:3};
 test("README ordering uses status, added date, plan, duration, title, ID",()=>{
@@ -38,9 +38,28 @@ test("compact table preserves sources and safe claim links",()=>{
  const md=renderReadme(catalog);
  const lines=md.split("\n").filter(l=>l.startsWith("| ["));
  assert.equal(lines.length,catalog.offers.length);
- assert.ok(lines.every(l=>l.replaceAll("\\|","").split("|").length===7));
+ assert.ok(lines.every(l=>l.replaceAll("\\|","").split("|").length===10));
  for(const o of catalog.offers){assert.ok(md.includes("]("+o.source_url+")"));assert.ok(md.includes("**"+o.title+"**"));if(o.redemption_method)assert.ok(md.includes(o.redemption_method));}
  assert.ok(md.includes("<summary>Eligibility & claim instructions"));
  assert.ok(md.includes("<summary>Candidates requiring verification"));
  assert.ok(md.includes("<summary>Historical and closed offers"));
+});
+
+test("compact cells distinguish unknown prices and partial markets",()=>{
+ assert.equal(offerFee({offer_price:0}),"0");
+ assert.equal(offerFee({offer_price:null}),"—");
+ assert.equal(offerFee({offer_price:2420,currency:"JPY"}),"JPY 2420");
+ assert.equal(marketCell({countries:["VN","US","JP"],countries_complete:false}),"VN, US +1*");
+ assert.equal(marketCell({countries:["JP"],countries_complete:true}),"JP");
+ assert.equal(marketCell({countries:null}),"—");
+ assert.equal(requirementCell({eligibility_type:"device",purchase_required:true}),"Device");
+ assert.equal(requirementCell({eligibility_type:"student"}),"Student");
+});
+test("all published offers are visible in a single plain Markdown table",()=>{
+ const md=renderReadme(catalog);
+ const current=md.split("## Current published offers")[1].split("## Verification & archive")[0];
+ assert.equal(current.split("\n").filter(l=>l.startsWith("| [")).length,catalog.offers.filter(o=>["expiring_soon","active","redeem_only","invitation_only"].includes(o.status)).length);
+ assert.equal(current.split("\n").filter(l=>l.startsWith("| Offer |")).length,1);
+ assert.doesNotMatch(current,/<details>|<br>|<sub>/);
+ assert.doesNotMatch(md,/## Latest additions|## Browse offers/);
 });
