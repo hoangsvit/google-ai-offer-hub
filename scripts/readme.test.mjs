@@ -1,7 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
-import {compareOffers,renderReadme,redeemCell} from "./generate-readme.mjs";
+import {compareOffers,renderReadme,redeemCell,offerGroup,offerFee} from "./generate-readme.mjs";
 const catalog=JSON.parse(await readFile(new URL("../data/offers.json",import.meta.url),"utf8"));
 const sample={id:"a",title:"Alpha",status:"active",added_at:"2026-12-03",plan:"Pro",duration_months:3};
 test("README ordering uses status, added date, plan, duration, title, ID",()=>{
@@ -43,4 +43,24 @@ test("compact table preserves sources and safe claim links",()=>{
  assert.ok(md.includes("<summary>Eligibility & claim instructions"));
  assert.ok(md.includes("<summary>Candidates requiring verification"));
  assert.ok(md.includes("<summary>Historical and closed offers"));
+});
+
+test("offer groups and promo fees avoid implying free total cost",()=>{
+ assert.equal(offerGroup({eligibility_type:"account",partner:"Google",offer_price:0}),"direct");
+ assert.equal(offerGroup({eligibility_type:"account",partner:"Itaú",offer_price:0}),"partners");
+ assert.equal(offerGroup({eligibility_type:"device",offer_price:0}),"devices");
+ assert.equal(offerGroup({eligibility_type:"student",offer_type:"discount"}),"discounts");
+ assert.equal(offerGroup({eligibility_type:"student",offer_price:0}),"education");
+ assert.equal(offerFee({offer_price:0}),"No AI fee");
+ assert.equal(offerFee({offer_price:null}),"Price varies / unknown");
+ assert.equal(offerFee({offer_price:2420,currency:"JPY"}),"JPY 2420 (promo)");
+});
+test("directory highlights newest offers and only confirmed imminent deadlines",()=>{
+ const example={id:"a",title:"Example",partner:"Google",plan:"Pro",status:"active",eligibility_type:"account",offer_price:0,source_url:"https://example.org",added_at:"2026-12-14"};
+ const md=renderReadme({as_of:"2026-12-14",offers:[{...example,title:"Confirmed",redeem_before:"2026-12-21"},{...example,id:"b",title:"Reported",reported_deadline:"2026-12-15"},{...example,id:"c",title:"Later",redeem_before:"2026-12-22"},{...example,id:"d",title:"Expired",status:"expired",redeem_before:"2026-12-15"}]});
+ const soon=md.split("## Ending soon\n")[1].split("## Browse offers")[0];
+ assert.match(soon,/Confirmed/);
+ assert.doesNotMatch(soon,/Reported|Later|Expired/);
+ assert.match(md,/## Latest additions/);
+ assert.match(md,/### Google account offers/);
 });
