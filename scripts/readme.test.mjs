@@ -38,7 +38,7 @@ test("compact table preserves sources and safe claim links",()=>{
  const md=renderReadme(catalog);
  const lines=md.split("\n").filter(l=>l.startsWith("| ["));
  assert.equal(lines.length,catalog.offers.length);
- assert.ok(lines.every(l=>l.replaceAll("\\|","").split("|").length===10));
+ assert.ok(lines.every(l=>l.replaceAll("\\|","").split("|").length===7));
  for(const o of catalog.offers){assert.ok(md.includes("]("+o.source_url+")"));assert.ok(md.includes("**"+o.title+"**"));if(o.redemption_method)assert.ok(md.includes(o.redemption_method));}
  assert.ok(md.includes("<summary>Eligibility & claim instructions"));
  assert.ok(md.includes("<summary>Candidates requiring verification"));
@@ -62,4 +62,15 @@ test("all published offers are visible in a single plain Markdown table",()=>{
  assert.equal(current.split("\n").filter(l=>l.startsWith("| Offer |")).length,1);
  assert.doesNotMatch(current,/<details>|<br>|<sub>/);
  assert.doesNotMatch(md,/## Latest additions|## Browse offers/);
+});
+
+test("fee guidance precedes rows and restricted offers stay labeled",()=>{
+ const md=renderReadme(catalog);
+ assert.ok(md.indexOf("**No AI fee**")>=0 && md.indexOf("**No AI fee**")<md.indexOf("| Offer |"));
+ for(const [status,label] of [["invitation_only","Eligible only"],["redeem_only","Redeem only"]]){
+  const row=renderReadme({...catalog,offers:[{...sample,status}]}).split("\n").find(l=>l.startsWith("| ["));
+  assert.ok(row.includes(label));
+ }
+ assert.equal(redeemCell({redemption_method:"Follow the KT registration SMS"}),"SMS");
+ assert.equal(redeemCell({redemption_method:"Apply for course"}),"Course");
 });
