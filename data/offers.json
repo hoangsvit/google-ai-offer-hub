@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-23",
   "offers": [
     {
       "id": "unbranded",
@@ -347,7 +347,7 @@
     {
       "id": "lennys",
       "partner": "Lenny's",
-      "title": "Lenny's Product Pass",
+      "title": "Lenny's Product Pass (Insider)",
       "plan": "Pro",
       "duration_months": 12,
       "reported_deadline": "2026-12-31",
@@ -380,7 +380,7 @@
       "minimum_age": 18,
       "new_user_only": null,
       "verification_method": null,
-      "redemption_method": "Eligible paid subscriber Product Pass",
+      "redemption_method": "Insider subscriber: claim the Google AI Pro code in Product Pass, then activate at Google",
       "redemption_limit": null,
       "auto_renew": true,
       "family_sharing": null,
@@ -388,8 +388,8 @@
       "source_url": "https://one.google.com/offer/terms-and-conditions/lennys-newsletter-aip-12month-trial",
       "redeem_url": "https://www.lennysproductpass.com/",
       "status": "active",
-      "notes": "Annual or Insider paid membership required; availability depends on membership and product inventory. Google terms give December 31, 2026 at 00:00 UTC-08:00; partner article lists a later time, so follow the earlier deadline. Countries are a verified subset. No stacking. Partner: https://www.lennysnewsletter.com/p/new-a-free-year-of-cursor-google",
-      "last_verified_at": "2026-12-08",
+      "notes": "Google AI Pro is an Insider-only benefit (advertised at US$400/year); the regular US$200/year Annual tier does not include it. Check code availability before purchasing: inventory is limited and the membership payment generally becomes nonrefundable after Product Pass terms are accepted. Activate at Google by December 31, 2026 at 08:00 UTC (15:00 Vietnam time); claiming a code alone is insufficient. A qualifying payment method is required; trials cannot stack and standard monthly Google One billing begins after 12 months unless canceled. Countries are a verified subset. Partner: https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow",
+      "last_verified_at": "2026-12-23",
       "redemption_tested": false,
       "added_at": "2026-12-03"
     },
