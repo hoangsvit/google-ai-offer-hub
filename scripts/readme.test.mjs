@@ -74,3 +74,20 @@ test("fee guidance precedes rows and restricted offers stay labeled",()=>{
  assert.equal(redeemCell({redemption_method:"Follow the KT registration SMS"}),"SMS");
  assert.equal(redeemCell({redemption_method:"Apply for course"}),"Course");
 });
+
+test("confirmed December 2026 expiry rows remain archived with sources and no active claim",()=>{
+ const md=renderReadme(catalog);
+ const current=md.split("## Current published offers")[1].split("## Verification & archive")[0];
+ const archived=md.split("<summary>Historical and closed offers")[1].split("</details>")[0];
+ for(const id of ["lennys","momo-google-play-first-payment-dec2026","momo-google-play-returning-payment-dec2026"]){
+  const o=catalog.offers.find(o=>o.id===id);
+  assert.ok(o,id);
+  assert.equal(o.status,"expired");
+  assert.equal(o.redeem_url,null);
+  assert.equal(redeemCell(o),"—");
+  assert.ok(!current.includes(o.title),id);
+  const row=archived.split("\n").find(line=>line.includes(o.title));
+  assert.ok(row?.includes("**Expired**") && row.includes(o.source_url) && row.endsWith(" · — |"),id);
+ }
+ assert.doesNotMatch(md,/\[Redeem(?: \/ check eligibility)?\]\(https:\/\/www\.lennysproductpass\.com\//);
+});
